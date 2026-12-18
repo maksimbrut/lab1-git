@@ -1,4 +1,5 @@
 //Брютов Максим Андреевич вариант 2
+// ошибка rejected non fast forward
 #include <iostream>
 #include <cmath>
 using namespace std;

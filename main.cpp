@@ -8,7 +8,9 @@ double squareArea(double a) {
 double squarePerimeter(double a) {
     return 4 * a;
 }
-
+double squareDiagonal(double a) {
+    return a * sqrt(2);
+}
 
 int main() {
     int choice;
@@ -17,6 +19,7 @@ int main() {
         cout << "\n=== Вариант 2: расчёты для квадрата ===\n";
         cout << "1. Площадь\n";
         cout << "2. Периметр\n";
+        cout << "3. Диагональ\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
@@ -31,6 +34,11 @@ int main() {
                 cout << "Введите сторону a: ";
                 cin >> a;
                 cout << "Периметр = " << squarePerimeter(a) << "\n";
+                break;
+            case 3:
+                cout << "Введите сторону a: ";
+                cin >> a;
+                cout << "Диагональ = " << squareDiagonal(a) << "\n";
                 break;
             case 0:
                 cout << "Работа завершена.\n";

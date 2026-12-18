@@ -1,3 +1,4 @@
+//Брютов Максим Андреевич вариант 2
 #include <iostream>
 #include <cmath>
 using namespace std;

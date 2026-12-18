@@ -5,6 +5,10 @@ using namespace std;
 double squareArea(double a) {
     return a * a;
 }
+double squarePerimeter(double a) {
+    return 4 * a;
+}
+
 
 int main() {
     int choice;
@@ -12,6 +16,7 @@ int main() {
     do {
         cout << "\n=== Вариант 2: расчёты для квадрата ===\n";
         cout << "1. Площадь\n";
+        cout << "2. Периметр\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
@@ -21,6 +26,11 @@ int main() {
                 cout << "Введите сторону a: ";
                 cin >> a;
                 cout << "Площадь = " << squareArea(a) << "\n";
+                break;
+             case 2:
+                cout << "Введите сторону a: ";
+                cin >> a;
+                cout << "Периметр = " << squarePerimeter(a) << "\n";
                 break;
             case 0:
                 cout << "Работа завершена.\n";
